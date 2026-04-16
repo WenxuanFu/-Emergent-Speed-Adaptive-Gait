@@ -1,0 +1,7 @@
+# 必须先 import isaacgym
+import isaacgym
+
+from legged_gym.utils import task_registry
+
+env_cfg, train_cfg = task_registry.get_cfgs(name="go1_pos_rough")
+print("velo_dir =", env_cfg.rewards.scales.velo_dir)

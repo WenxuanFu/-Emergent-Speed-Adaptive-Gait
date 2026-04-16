@@ -1,0 +1,5 @@
+training/legged_gym/logs/*
+!training/legged_gym/logs/go2_pos_plain_forward_PDgo/
+!training/legged_gym/logs/go2_pos_plain_forward_PDgo/**
+!training/legged_gym/logs/gait_logs
+deployment/go2_deploy/unitree_sdk2/
